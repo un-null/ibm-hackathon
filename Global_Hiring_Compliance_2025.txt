@@ -1,0 +1,17 @@
+*** GLOBAL HIRING COMPLIANCE GUIDELINES (2025 EDITION) ***
+CONFIDENTIAL - INTERNAL HR USE ONLY
+
+[INDONESIA]
+- Mandatory Bonus: "Tunjangan Hari Raya" (THR) is a mandatory religious holiday allowance. It is equivalent to 1 month of salary and must be paid 7 days before Eid al-Fitr.
+- Termination: Severance pay is high (approx. 2-month salary per year of service).
+- Working Hours: Standard is 40 hours/week. Overtime must be paid at 1.5x hourly rate.
+- Hiring Risks: Avoid "Contractor" misclassification. Long-term contractors must be converted to permanent employees after 2 years.
+
+[VIETNAM]
+- 13th Month Salary: Not legally mandatory but culturally expected. Failure to pay results in 90% offer rejection rate.
+- Probation: Maximum 2 months for technical roles. Salary during probation must be at least 85% of official wage.
+- Social Insurance: Employer contributes 21.5% of gross salary.
+
+[INDIA]
+- Provident Fund (PF): Mandatory 12% employee + 12% employer contribution.
+- Notice Period: Standard notice period for Senior Devs is 60-90 days. Offers with "Immediate Joining" often fail or require buyout.

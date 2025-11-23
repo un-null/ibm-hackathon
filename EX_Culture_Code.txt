@@ -1,0 +1,13 @@
+GUIDELINES FOR GLOBAL ENGINEERING JOB DESCRIPTIONS:
+
+1. LOW CONTEXT OVER HIGH CONTEXT:
+   - Bad: "We are looking for someone who understands our atmosphere."
+   - Good: "We are looking for a developer who ships code daily and attends standups."
+
+2. REMOVE JAPANESE LEGACY BIAS:
+   - Do not ask for "Loyalty" or "Long-term commitment" in the first interaction.
+   - Focus on "Impact," "Growth," and "Technology."
+
+3. SPECIFICITY RULES:
+   - Replace "Good communication" with "Ability to write clear documentation in English."
+   - Replace "Hard worker" with "Results-oriented."

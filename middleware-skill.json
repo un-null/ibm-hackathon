@@ -1,0 +1,128 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Global Talent Reasoning Engine",
+    "description": "Calculates Purchasing Power Parity (PPP), Audits Job Descriptions for 'Wage Justice', and Rewrites text using IBM Granite.",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://caustically-unsyringed-annice.ngrok-free.dev"
+    }
+  ],
+  "paths": {
+    "/audit_and_rewrite": {
+      "post": {
+        "summary": "Audit And Rewrite JD",
+        "operationId": "audit_and_rewrite",
+        "description": "Takes a draft JD and budget, checks real-time economic context, simulates candidate persona, and rewrites the text.",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/JDRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Analysis",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgentResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "JDRequest": {
+        "type": "object",
+        "properties": {
+          "jd_text": {
+            "type": "string",
+            "title": "Job Description Text",
+            "description": "The raw job description provided by the user (English or Japanese)."
+          },
+          "budget_usd": {
+            "type": "integer",
+            "title": "Annual Budget (USD)",
+            "description": "The annual salary budget in US Dollars."
+          },
+          "country": {
+            "type": "string",
+            "title": "Target Country",
+            "description": "The country to hire in (e.g., Indonesia, Vietnam)."
+          }
+        },
+        "required": ["jd_text", "budget_usd", "country"],
+        "title": "JDRequest"
+      },
+      "AgentResponse": {
+        "type": "object",
+        "title": "Agent Analysis Report",
+        "properties": {
+          "status": {
+            "type": "string"
+          },
+          "meta": {
+            "type": "object",
+            "title": "Economic Metadata",
+            "properties": {
+              "compliance_check": {
+                "type": "string",
+                "title": "Legal Compliance Note"
+              },
+              "real_purchasing_power": {
+                "type": "number",
+                "title": "Local Purchasing Power"
+              }
+            }
+          },
+          "agent_output": {
+            "type": "object",
+            "title": "AI Reasoning Output",
+            "properties": {
+              "translated_input": {
+                "type": "string",
+                "title": "English Translation"
+              },
+              "risk_level": {
+                "type": "string",
+                "title": "Risk Level"
+              },
+              "market_comment": {
+                "type": "string",
+                "title": "Market & Wage Analysis"
+              },
+              "persona_feedback": {
+                "type": "string",
+                "title": "Candidate Persona Feedback"
+              },
+              "cultural_critique": {
+                "type": "array",
+                "items": { "type": "string" },
+                "title": "Vague Terms Found"
+              },
+              "rewritten_subject_line": {
+                "type": "string",
+                "title": "Optimized Subject Line"
+              },
+              "rewritten_body": {
+                "type": "string",
+                "title": "Optimized JD Text"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

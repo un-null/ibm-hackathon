@@ -1,0 +1,15 @@
+MARKET DATA - ENGINEERING SALARIES (ANNUAL USD):
+
+REGION: VIETNAM
+- Junior React Dev: $12,000 - $18,000
+- Mid-Level React Dev: $18,000 - $30,000
+- Senior React Dev: $30,000 - $50,000
+
+REGION: INDIA
+- Junior React Dev: $10,000 - $15,000
+- Mid-Level React Dev: $15,000 - $28,000
+- Senior React Dev: $28,000 - $48,000
+
+REGION: USA (REMOTE)
+- Junior React Dev: $60,000 - $80,000
+...
